@@ -1,0 +1,142 @@
+ /* RESET CSS*/
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    color: #272727 (0, 0, 0);
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background-color:#FEFCFD;
+    height: 130px;
+    display: flex;
+    justify-content: flex start;
+    align-items: center;
+    padding: 5px 10%;
+
+}
+header .logo {
+    width: 325px;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+header .logo h1{
+    color: #272727;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+ header .logo img {
+    height: 100px ;
+ }
+
+main {
+    background-color:#fddfeb;
+    height: 100px;
+    flex: 1;
+}
+main .cards-container {
+    width: 90%;
+    max-width: 1200px;
+    /* background-color: #F7E6E1; */
+    margin: 20px auto;
+    display: flex;
+    gap: 2%;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.card {
+    width: 250px;
+    height: 544px;
+    background-color:#FEFBFE;
+    
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 15px;
+    /*transicao*/
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+} 
+
+/*imagem dos cards*/
+.card img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover; /*cortar a foto*/
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.card h2 {
+    color: #272727;
+    border-bottom: 2px solid #e97584;
+  padding-bottom: 5px
+}
+
+.card p {
+    font-size: 16px;
+  color: #272727;
+}
+
+/*deixar a separação de categorias bonita*/
+.categoria {
+  margin-bottom: 40px;
+  color: #FEFCFD;
+}
+
+.categoria h1 {
+  text-align: center;
+  color: #e5314C;
+  position: relative;
+  margin: 40px 0 25px;
+}
+
+/*linhas do lado do titulo*/
+.categoria h1::before,
+.categoria h1::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 30%;
+  height: 2px;
+  background-color: #e5314C;
+  opacity: 0.6;
+}
+
+.categoria h1::before {
+  left: 0;
+}
+
+.categoria h1::after {
+  right: 0;
+}
+/*footer*/
+footer {
+    background-color:#FEFCFD ;
+    padding: 5px 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+footer p {
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #272727;
+    font-weight: 700;
+}
+
